@@ -1,0 +1,106 @@
+﻿
+@model ColdChainMonitor.Models.Alert
+
+@{
+    ViewData["Title"] = "Alert Details";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="mb-4">
+        <a asp-action="Index" class="text-decoration-none text-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Alerts
+        </a>
+    </div>
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Alert Details</h2>
+        <p class="text-muted">View complete alert information</p>
+    </div>
+
+    <div class="card border-0 shadow-sm">
+        <div class="card-body p-4">
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <label class="text-muted">Alert ID</label>
+                    <h5>@Model.Id</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Alert Type</label>
+                    <h5>@Model.AlertType</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Shipment Number</label>
+                    <h5>@(Model.Shipment?.ShipmentNumber ?? "N/A")</h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Temperature</label>
+                    <h5>
+                        @(Model.TemperatureLog != null
+                            ? Model.TemperatureLog.Temperature + " °C"
+                            : "N/A")
+                    </h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Severity</label>
+                    <h5>
+                        @if (Model.Severity == "High")
+                        {
+                            <span class="badge bg-danger">High</span>
+                        }
+                        else if (Model.Severity == "Medium")
+                        {
+                            <span class="badge bg-warning text-dark">Medium</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-info text-dark">
+                                @Model.Severity
+                            </span>
+                        }
+                    </h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Status</label>
+                    <h5>
+                        @if (Model.IsResolved)
+                        {
+                            <span class="badge bg-success">Resolved</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-danger">Pending</span>
+                        }
+                    </h5>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Created Date</label>
+                    <h5>@Model.CreatedAt.ToString("dd-MM-yyyy HH:mm")</h5>
+                </div>
+
+                <div class="col-12">
+                    <label class="text-muted">Alert Message</label>
+                    <div class="alert alert-warning mt-2">
+                        @Model.Message
+                    </div>
+                </div>
+
+            </div>
+
+            <hr />
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Back
+            </a>
+
+        </div>
+    </div>
+</div>

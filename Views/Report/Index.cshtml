@@ -1,0 +1,550 @@
+﻿
+@using System.Text.Json
+
+@{
+    ViewData["Title"] = "Reports & Analytics";
+
+    var shipmentStatusesJson = JsonSerializer.Serialize(ViewBag.ShipmentStatuses);
+    var temperatureTrendJson = JsonSerializer.Serialize(ViewBag.TemperatureTrend);
+}
+
+<style>
+    .report-page {
+        color: #263449;
+    }
+
+    .report-heading h3 {
+        font-weight: 750;
+        color: #172b4d;
+    }
+
+    .report-card {
+        background: #fff;
+        border: 1px solid #edf0f5;
+        border-radius: 14px;
+        padding: 20px;
+        height: 100%;
+        box-shadow: 0 4px 15px rgba(20,40,80,.04);
+    }
+
+    .report-label {
+        color: #8491a5;
+        font-size: 13px;
+    }
+
+    .report-number {
+        font-size: 27px;
+        font-weight: 750;
+        color: #172b4d;
+    }
+
+    .report-icon {
+        width: 43px;
+        height: 43px;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        font-size: 20px;
+    }
+
+    .chart-area {
+        position: relative;
+        height: 250px;
+    }
+
+    .status-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 9px 0;
+        border-bottom: 1px solid #edf0f5;
+        font-size: 13px;
+    }
+
+    .status-dot {
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        margin-right: 7px;
+    }
+
+    .route-item {
+        border-left: 3px solid #2563eb;
+        padding: 10px 15px;
+        margin-bottom: 12px;
+        background: #f8faff;
+        border-radius: 0 9px 9px 0;
+    }
+
+    .table thead th {
+        color: #8491a5;
+        font-size: 12px;
+        text-transform: uppercase;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    .table td {
+        vertical-align: middle;
+        font-size: 13px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        font-weight: 700;
+        margin-bottom: 18px;
+    }
+
+    .soft-badge {
+        padding: 6px 10px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 600;
+    }
+</style>
+
+<div class="report-page">
+
+    <!-- Heading -->
+    <div class="report-heading d-flex justify-content-between align-items-center flex-wrap mb-4">
+        <div>
+            <h3>Cold Chain Analytics</h3>
+            <p class="text-muted mb-0">
+                Logistics performance, shipment tracking and temperature monitoring
+            </p>
+        </div>
+
+        <div class="text-muted small mt-2">
+            <i class="bi bi-calendar3 me-1"></i>
+            Report generated: @DateTime.Now.ToString("dd MMM yyyy")
+        </div>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-xl-3 col-md-6">
+            <div class="report-card">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <div class="report-label">Total Shipments</div>
+                        <div class="report-number">@ViewBag.TotalShipments</div>
+                        <small class="text-muted">All registered shipments</small>
+                    </div>
+                    <div class="report-icon bg-primary-subtle text-primary">
+                        <i class="bi bi-truck"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="report-card">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <div class="report-label">Delivered Shipments</div>
+                        <div class="report-number text-success">@ViewBag.DeliveredShipments</div>
+                        <small class="text-muted">Successfully delivered</small>
+                    </div>
+                    <div class="report-icon bg-success-subtle text-success">
+                        <i class="bi bi-check-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="report-card">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <div class="report-label">Temperature Readings</div>
+                        <div class="report-number">@ViewBag.TotalReadings</div>
+                        <small class="text-muted">Recorded readings</small>
+                    </div>
+                    <div class="report-icon bg-info-subtle text-info">
+                        <i class="bi bi-thermometer-half"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="report-card">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <div class="report-label">Pending Alerts</div>
+                        <div class="report-number text-danger">@ViewBag.PendingAlerts</div>
+                        <small class="text-muted">Require attention</small>
+                    </div>
+                    <div class="report-icon bg-danger-subtle text-danger">
+                        <i class="bi bi-bell"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+    <div class="row g-3 mb-4">
+
+        <!-- Shipment Status -->
+        <div class="col-lg-4">
+            <div class="report-card">
+                <h5 class="section-title">Transit Status</h5>
+
+                <div class="chart-area">
+                    <canvas id="shipmentChart"></canvas>
+                </div>
+
+                <div id="shipmentLegend" class="mt-3"></div>
+            </div>
+        </div>
+
+        <!-- Temperature Trend -->
+        <div class="col-lg-8">
+            <div class="report-card">
+                <h5 class="section-title">Temperature Stability</h5>
+                <p class="text-muted small">
+                    Average recorded temperature over the last 7 days
+                </p>
+
+                <div class="chart-area">
+                    <canvas id="temperatureChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Storage and Alerts -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-lg-6">
+            <div class="report-card">
+                <h5 class="section-title">Cold Storage Capacity</h5>
+
+                <div class="text-center py-4">
+                    <i class="bi bi-snow2 text-primary" style="font-size:45px;"></i>
+
+                    <h5 class="mt-3 fw-bold">Storage Capacity Data</h5>
+
+                    <p class="text-muted small mb-0">
+                        Storage capacity and occupied stock fields are not configured
+                        in the current database.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="report-card">
+                <h5 class="section-title">Monitoring Analytics</h5>
+
+                <div class="status-item">
+                    <span>Total Alerts</span>
+                    <strong>@ViewBag.TotalAlerts</strong>
+                </div>
+
+                <div class="status-item">
+                    <span class="text-danger">Pending Alerts</span>
+                    <strong class="text-danger">@ViewBag.PendingAlerts</strong>
+                </div>
+
+                <div class="status-item">
+                    <span class="text-success">Resolved Alerts</span>
+                    <strong class="text-success">@ViewBag.ResolvedAlerts</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Out-of-Range Readings</span>
+                    <strong class="text-danger">@ViewBag.OutOfRangeReadings</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Active Products</span>
+                    <strong>@ViewBag.ActiveProducts</strong>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Shipment Routes -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-lg-5">
+            <div class="report-card">
+                <h5 class="section-title">Delivery Route Overview</h5>
+
+                @if (ViewBag.RecentShipments != null &&
+                     ViewBag.RecentShipments.Count > 0)
+                {
+                    foreach (var shipment in ViewBag.RecentShipments)
+                    {
+                        <div class="route-item">
+                            <div class="d-flex justify-content-between">
+                                <strong>@shipment.ShipmentNumber</strong>
+                                <span class="soft-badge bg-primary-subtle text-primary">
+                                    @shipment.Status
+                                </span>
+                            </div>
+
+                            <div class="small text-muted mt-2">
+                                <i class="bi bi-geo-alt text-success"></i>
+                                @shipment.Origin
+
+                                <i class="bi bi-arrow-right mx-2"></i>
+
+                                <i class="bi bi-geo-alt text-danger"></i>
+                                @shipment.Destination
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p class="text-muted">No shipment routes available.</p>
+                }
+
+                <small class="text-muted">
+                    Actual map tracking requires GPS coordinates, which are not
+                    currently stored in the database.
+                </small>
+            </div>
+        </div>
+
+        <!-- Weekly Summary -->
+        <div class="col-lg-7">
+            <div class="report-card">
+                <h5 class="section-title">Weekly Delivery Summary</h5>
+
+                <div class="chart-area">
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Product Temperature Details -->
+    <div class="report-card mb-4">
+        <h5 class="section-title">Product Temperature Details</h5>
+
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Minimum Temperature</th>
+                        <th>Maximum Temperature</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (ViewBag.Products != null && ViewBag.Products.Count > 0)
+                    {
+                        foreach (var product in ViewBag.Products)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@product.ProductName</td>
+                                <td>@product.MinTemperature °C</td>
+                                <td>@product.MaxTemperature °C</td>
+                                <td>
+                                    @if (product.IsActive)
+                                    {
+                                        <span class="badge bg-success-subtle text-success">
+                                            Active
+                                        </span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary-subtle text-secondary">
+                                            Inactive
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center text-muted">
+                                No products available.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Recent Shipments -->
+    <div class="report-card">
+        <h5 class="section-title">Recent Shipments</h5>
+
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>Shipment Number</th>
+                        <th>Product</th>
+                        <th>Origin</th>
+                        <th>Destination</th>
+                        <th>Vehicle</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (ViewBag.RecentShipments != null &&
+                         ViewBag.RecentShipments.Count > 0)
+                    {
+                        foreach (var shipment in ViewBag.RecentShipments)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@shipment.ShipmentNumber</td>
+                                <td>@(shipment.Product?.ProductName ?? "N/A")</td>
+                                <td>@shipment.Origin</td>
+                                <td>@shipment.Destination</td>
+                                <td>@shipment.VehicleNumber</td>
+                                <td>
+                                    <span class="badge bg-primary-subtle text-primary">
+                                        @shipment.Status
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" class="text-center text-muted">
+                                No shipments available.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+@section Scripts {
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        const shipmentStatuses = @Html.Raw(shipmentStatusesJson);
+        const temperatureTrend = @Html.Raw(temperatureTrendJson);
+
+        // Shipment Status Doughnut Chart
+        const shipmentLabels = shipmentStatuses.map(x => x.Status);
+        const shipmentCounts = shipmentStatuses.map(x => x.Count);
+
+        new Chart(document.getElementById('shipmentChart'), {
+            type: 'doughnut',
+            data: {
+                labels: shipmentLabels,
+                datasets: [{
+                    data: shipmentCounts,
+                    backgroundColor: [
+                        '#2563eb',
+                        '#10b981',
+                        '#f59e0b',
+                        '#ef4444',
+                        '#8b5cf6'
+                    ],
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '68%',
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        document.getElementById('shipmentLegend').innerHTML =
+            shipmentLabels.length === 0
+            ? '<p class="text-muted small text-center">No shipment data available.</p>'
+            : shipmentLabels.map((label, index) => `
+                <div class="status-item">
+                    <span>${label}</span>
+                    <strong>${shipmentCounts[index]}</strong>
+                </div>
+            `).join('');
+
+        // Temperature Stability Line Chart
+        new Chart(document.getElementById('temperatureChart'), {
+            type: 'line',
+            data: {
+                labels: temperatureTrend.map(x => x.Date),
+                datasets: [{
+                    label: 'Average Temperature (°C)',
+                    data: temperatureTrend.map(x => x.Average),
+                    borderColor: '#0d9488',
+                    backgroundColor: 'rgba(13,148,136,0.12)',
+                    fill: true,
+                    tension: 0.4,
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        title: {
+                            display: true,
+                            text: 'Temperature °C'
+                        }
+                    }
+                }
+            }
+        });
+
+        // Weekly Shipment Summary
+        new Chart(document.getElementById('weeklyChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Delivered', 'In Transit', 'Other'],
+                datasets: [{
+                    label: 'Shipments',
+                    data: [
+                        @ViewBag.DeliveredShipments,
+                        @ViewBag.InTransitShipments,
+                        Math.max(0, @ViewBag.TotalShipments - @ViewBag.DeliveredShipments - @ViewBag.InTransitShipments)
+                    ],
+                    backgroundColor: ['#10b981', '#2563eb', '#f59e0b'],
+                    borderRadius: 7
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+}

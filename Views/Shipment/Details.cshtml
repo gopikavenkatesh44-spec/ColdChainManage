@@ -1,0 +1,89 @@
+﻿
+@model ColdChainMonitor.Models.Shipment
+
+@{
+    ViewData["Title"] = "Shipment Details";
+}
+
+<div class="container-fluid py-3">
+
+    <div class="mb-4">
+        <a asp-action="Index" class="text-decoration-none text-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Shipments
+        </a>
+        <h2 class="fw-bold mt-3">Shipment Details</h2>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body p-4">
+
+            <h5 class="fw-bold mb-4">
+                Shipment: @Model.ShipmentNumber
+            </h5>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Shipment Number</small>
+                    <h6>@Model.ShipmentNumber</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Product</small>
+                    <h6>@(Model.Product?.ProductName ?? "Not available")</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Origin</small>
+                    <h6>@Model.Origin</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Destination</small>
+                    <h6>@Model.Destination</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Vehicle Number</small>
+                    <h6>@Model.VehicleNumber</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Start Date</small>
+                    <h6>@Model.StartDate.ToString("dd-MMM-yyyy hh:mm tt")</h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Expected Delivery</small>
+                    <h6>
+                        @(Model.ExpectedDeliveryDate?.ToString("dd-MMM-yyyy hh:mm tt") ?? "Not specified")
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <small class="text-secondary">Status</small>
+                    <h6>
+                        <span class="badge bg-primary">
+                            @Model.Status
+                        </span>
+                    </h6>
+                </div>
+
+            </div>
+
+            <div class="mt-4 d-flex gap-2">
+                <a asp-action="Edit"
+                   asp-route-id="@Model.Id"
+                   class="btn btn-warning">
+                    Edit Shipment
+                </a>
+
+                <a asp-action="Index"
+                   class="btn btn-outline-secondary">
+                    Back
+                </a>
+            </div>
+
+        </div>
+    </div>
+</div>

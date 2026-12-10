@@ -1,0 +1,195 @@
+﻿
+@model ColdChainMonitor.Models.IssueReport
+
+@{
+    ViewData["Title"] = "Report Issue";
+    Layout = "~/Views/Shared/_ColdChainLayout.cshtml";
+    var shipments = ViewBag.Shipments as IEnumerable<ColdChainMonitor.Models.Shipment>;
+}
+
+<style>
+    .issue-card {
+        background: white;
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: 0 8px 30px rgba(0,0,0,.06);
+        max-width: 850px;
+        margin: auto;
+    }
+
+    .issue-heading {
+        color: #172554;
+        font-weight: 800;
+    }
+
+    .issue-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 15px;
+        background: #fff1f2;
+        color: #e11d48;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 25px;
+    }
+
+    .form-control, .form-select {
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: #6366f1;
+        box-shadow: 0 0 0 3px rgba(99,102,241,.12);
+    }
+
+    .submit-btn {
+        background: #4f46e5;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 10px;
+        font-weight: 600;
+    }
+
+    .submit-btn:hover {
+        background: #3730a3;
+        color: white;
+    }
+</style>
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <h3 class="issue-heading">Report an Issue</h3>
+        <p class="text-secondary">
+            Inform the administration about shipment problems or delivery issues.
+        </p>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Success"]
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="issue-card">
+
+        <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="issue-icon">
+                <i class="bi bi-exclamation-triangle"></i>
+            </div>
+            <div>
+                <h4 class="fw-bold mb-1">Issue Details</h4>
+                <p class="text-secondary mb-0">
+                    Fill in the information below.
+                </p>
+            </div>
+        </div>
+
+        <form asp-controller="Worker"
+              asp-action="ReportIssue"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Select Shipment</label>
+
+                <select asp-for="ShipmentId" class="form-select">
+                    <option value="">-- Select your shipment --</option>
+
+                    @if (shipments != null)
+                    {
+                        foreach (var shipment in shipments)
+                        {
+                            <option value="@shipment.Id">
+                                @shipment.ShipmentNumber -
+                                @shipment.Destination
+                            </option>
+                        }
+                    }
+                </select>
+
+                <span asp-validation-for="ShipmentId"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Title" class="form-label fw-semibold">
+                    Issue Title
+                </label>
+
+                <input asp-for="Title"
+                       class="form-control"
+                       placeholder="Example: Shipment delay" />
+
+                <span asp-validation-for="Title"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Description"
+                       class="form-label fw-semibold">
+                    Description
+                </label>
+
+                <textarea asp-for="Description"
+                          class="form-control"
+                          rows="5"
+                          placeholder="Explain the issue clearly..."></textarea>
+
+                <span asp-validation-for="Description"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="Severity"
+                       class="form-label fw-semibold">
+                    Severity
+                </label>
+
+                <select asp-for="Severity" class="form-select">
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                    <option value="Critical">Critical</option>
+                </select>
+
+                <span asp-validation-for="Severity"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+                <a asp-controller="Worker"
+                   asp-action="Index"
+                   class="btn btn-light">
+                    Cancel
+                </a>
+
+                <button type="submit" class="submit-btn">
+                    <i class="bi bi-send me-2"></i>
+                    Submit Issue
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

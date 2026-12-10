@@ -1,0 +1,173 @@
+﻿
+@model ColdChainMonitor.Models.TemperatureLog
+
+@{
+    ViewData["Title"] = "Add Temperature Reading";
+}
+
+<div class="container-fluid">
+
+    <div class="mb-4">
+        <a asp-action="Index" class="text-decoration-none text-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Temperature Logs
+        </a>
+    </div>
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Add Temperature Reading</h2>
+        <p class="text-muted">
+            Record shipment temperature and monitor cold chain conditions
+        </p>
+    </div>
+
+    <div class="row">
+
+        <div class="col-lg-8">
+
+            <div class="card border-0 shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <form asp-action="Create" method="post">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger mb-3"></div>
+
+                        <div class="mb-4">
+                            <label asp-for="ShipmentId"
+                                   class="form-label fw-semibold">
+                                Select Shipment
+                            </label>
+
+                            <select asp-for="ShipmentId"
+                                    asp-items="ViewBag.ShipmentId"
+                                    class="form-select">
+                                <option value="">-- Select Shipment --</option>
+                            </select>
+
+                            <span asp-validation-for="ShipmentId"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Temperature"
+                                   class="form-label fw-semibold">
+                                Temperature (°C)
+                            </label>
+
+                            <div class="input-group">
+                                <input asp-for="Temperature"
+                                       type="number"
+                                       step="0.01"
+                                       class="form-control"
+                                       placeholder="Enter temperature" />
+
+                                <span class="input-group-text">°C</span>
+                            </div>
+
+                            <span asp-validation-for="Temperature"
+                                  class="text-danger"></span>
+
+                            <small class="text-muted">
+                                System automatically checks the product's
+                                allowed temperature range.
+                            </small>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="RecordedAt"
+                                   class="form-label fw-semibold">
+                                Recorded Date and Time
+                            </label>
+
+                            <input asp-for="RecordedAt"
+                                   type="datetime-local"
+                                   class="form-control"
+                                   value="@DateTime.Now.ToString("yyyy-MM-ddTHH:mm")" />
+
+                            <span asp-validation-for="RecordedAt"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Remarks"
+                                   class="form-label fw-semibold">
+                                Remarks
+                            </label>
+
+                            <textarea asp-for="Remarks"
+                                      class="form-control"
+                                      rows="3"
+                                      placeholder="Enter additional remarks"></textarea>
+
+                            <span asp-validation-for="Remarks"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <hr />
+
+                        <div class="d-flex gap-2">
+
+                            <button type="submit" class="btn btn-primary px-4">
+                                <i class="bi bi-save me-1"></i>
+                                Save Reading
+                            </button>
+
+                            <a asp-action="Index"
+                               class="btn btn-outline-secondary px-4">
+                                Cancel
+                            </a>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 mt-4 mt-lg-0">
+
+            <div class="card border-0 shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <div class="text-primary mb-3">
+                        <i class="bi bi-info-circle fs-2"></i>
+                    </div>
+
+                    <h5 class="fw-bold">Temperature Monitoring</h5>
+
+                    <p class="text-muted">
+                        Every temperature reading is checked against the
+                        selected product's minimum and maximum limits.
+                    </p>
+
+                    <div class="alert alert-success">
+                        <i class="bi bi-check-circle me-2"></i>
+                        Normal temperature readings are saved successfully.
+                    </div>
+
+                    <div class="alert alert-danger mb-0">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        Out-of-range readings automatically generate
+                        a high severity alert.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

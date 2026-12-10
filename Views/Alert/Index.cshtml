@@ -1,0 +1,142 @@
+﻿
+@model IEnumerable<ColdChainMonitor.Models.Alert>
+
+@{
+    ViewData["Title"] = "Alerts";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">Alert Management</h2>
+            <p class="text-muted">Monitor and manage temperature alerts</p>
+        </div>
+
+        <div>
+            <span class="badge bg-danger fs-6">
+                Total Alerts: @Model.Count()
+            </span>
+        </div>
+    </div>
+
+    <div class="card border-0 shadow-sm">
+        <div class="card-body">
+
+            @if (!Model.Any())
+            {
+                <div class="text-center py-5">
+                    <h5 class="text-muted">No alerts available</h5>
+                    <p class="text-muted">
+                        Temperature alerts will appear here.
+                    </p>
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+
+                        <thead class="table-light">
+                            <tr>
+                                <th>Alert Type</th>
+                                <th>Shipment</th>
+                                <th>Message</th>
+                                <th>Severity</th>
+                                <th>Created Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var alert in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        <strong>@alert.AlertType</strong>
+                                    </td>
+
+                                    <td>
+                                        @(alert.Shipment?.ShipmentNumber ?? "N/A")
+                                    </td>
+
+                                    <td>
+                                        @alert.Message
+                                    </td>
+
+                                    <td>
+                                        @if (alert.Severity == "High")
+                                        {
+                                            <span class="badge bg-danger">High</span>
+                                        }
+                                        else if (alert.Severity == "Medium")
+                                        {
+                                            <span class="badge bg-warning text-dark">Medium</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-info text-dark">
+                                                @alert.Severity
+                                            </span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @alert.CreatedAt.ToString("dd-MM-yyyy HH:mm")
+                                    </td>
+
+                                    <td>
+                                        @if (alert.IsResolved)
+                                        {
+                                            <span class="badge bg-success">Resolved</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Pending</span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <a asp-action="Details"
+                                           asp-route-id="@alert.Id"
+                                           class="btn btn-sm btn-outline-primary">
+                                            View
+                                        </a>
+
+                                        @if (!alert.IsResolved)
+                                        {
+                                            <form asp-action="Resolve"
+                                                  asp-route-id="@alert.Id"
+                                                  method="post"
+                                                  class="d-inline">
+                                                <button type="submit"
+                                                        class="btn btn-sm btn-success">
+                                                    Resolve
+                                                </button>
+                                            </form>
+                                        }
+                                        else
+                                        {
+                                            <form asp-action="Reopen"
+                                                  asp-route-id="@alert.Id"
+                                                  method="post"
+                                                  class="d-inline">
+                                                <button type="submit"
+                                                        class="btn btn-sm btn-warning">
+                                                    Reopen
+                                                </button>
+                                            </form>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+
+                    </table>
+                </div>
+            }
+
+        </div>
+    </div>
+</div>

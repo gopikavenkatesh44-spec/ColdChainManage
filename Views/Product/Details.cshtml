@@ -1,0 +1,109 @@
+﻿
+@model ColdChainMonitor.Models.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+}
+
+<div class="mb-4">
+    <a asp-action="Index" class="text-decoration-none text-secondary">
+        <i class="bi bi-arrow-left"></i> Back to Products
+    </a>
+</div>
+
+<div class="mb-4">
+    <h3 class="fw-bold">Product Details</h3>
+    <p class="muted-text">
+        Complete information about the selected product.
+    </p>
+</div>
+
+<div class="content-card">
+
+    <div class="text-center py-4">
+
+        <div class="stat-icon bg-primary-subtle text-primary mx-auto"
+             style="width:75px;height:75px;font-size:32px;">
+            <i class="bi bi-box-seam"></i>
+        </div>
+
+        <h4 class="fw-bold mt-3">@Model.ProductName</h4>
+
+        <span class="badge @(Model.IsActive ? "bg-success-subtle text-success" : "bg-secondary-subtle text-secondary")">
+            @(Model.IsActive ? "Active Product" : "Inactive Product")
+        </span>
+
+        <p class="muted-text mt-2">
+            Product ID: #@Model.Id
+        </p>
+
+    </div>
+
+    <hr />
+
+    <h5 class="fw-bold mb-4">
+        <i class="bi bi-info-circle text-primary me-2"></i>
+        Product Information
+    </h5>
+
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <p class="muted-text">Product ID</p>
+                <h5 class="fw-bold">#@Model.Id</h5>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <p class="muted-text">Product Name</p>
+                <h5 class="fw-bold">@Model.ProductName</h5>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="stat-card">
+                <p class="muted-text">Storage Temperature</p>
+                <h5 class="fw-bold text-success">
+                    @Model.MinTemperature °C -
+                    @Model.MaxTemperature °C
+                </h5>
+            </div>
+        </div>
+
+        <div class="col-md-12">
+            <div class="stat-card">
+                <p class="muted-text">Description</p>
+                <p class="mb-0">
+                    @(Model.Description ?? "No description available")
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="alert alert-info border-0 mt-4">
+        <i class="bi bi-thermometer-half me-2"></i>
+        The product should be stored within the specified
+        temperature range.
+    </div>
+
+    <hr />
+
+    <div class="d-flex justify-content-end gap-2">
+
+        <a asp-action="Index" class="btn btn-light border">
+            Back
+        </a>
+
+        <a asp-action="Edit"
+           asp-route-id="@Model.Id"
+           class="btn btn-primary">
+            <i class="bi bi-pencil me-2"></i>
+            Edit Product
+        </a>
+
+    </div>
+
+</div>

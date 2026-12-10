@@ -1,0 +1,171 @@
+﻿
+@model ColdChainMonitor.Models.TemperatureLog
+
+@{
+    ViewData["Title"] = "Temperature Details";
+
+    var product = Model.Shipment?.Product;
+
+    var isOutOfRange = product != null &&
+        (Model.Temperature < product.MinTemperature ||
+         Model.Temperature > product.MaxTemperature);
+}
+
+<div class="container-fluid">
+
+    <div class="mb-4">
+        <a asp-action="Index" class="text-decoration-none text-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Temperature Logs
+        </a>
+    </div>
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Temperature Reading Details</h2>
+        <p class="text-muted">
+            Complete information about the selected temperature reading
+        </p>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-lg-8">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h5 class="fw-bold mb-0">Reading Information</h5>
+
+                        @if (isOutOfRange)
+                        {
+                            <span class="badge bg-danger fs-6">Out of Range</span>
+                        }
+                        else if (product != null)
+                        {
+                            <span class="badge bg-success fs-6">Normal</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary fs-6">Unknown</span>
+                        }
+                    </div>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Reading ID</label>
+                            <h5 class="fw-semibold">@Model.Id</h5>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Shipment Number</label>
+                            <h5 class="fw-semibold">
+                                @(Model.Shipment?.ShipmentNumber ?? "N/A")
+                            </h5>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Temperature</label>
+                            <h4 class="fw-bold @(isOutOfRange ? "text-danger" : "text-success")">
+                                @($"{Model.Temperature} °C")
+                            </h4>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Allowed Temperature Range</label>
+
+                            @if (product != null)
+                            {
+                                <h5 class="fw-semibold">
+                                    @($"{product.MinTemperature} °C - {product.MaxTemperature} °C")
+                                </h5>
+                            }
+                            else
+                            {
+                                <h5 class="fw-semibold">N/A</h5>
+                            }
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Recorded Date</label>
+                            <h5 class="fw-semibold">
+                                @Model.RecordedAt.ToString("dd-MM-yyyy")
+                            </h5>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="text-muted">Recorded Time</label>
+                            <h5 class="fw-semibold">
+                                @Model.RecordedAt.ToString("hh:mm tt")
+                            </h5>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="text-muted">Remarks</label>
+                            <div class="bg-light rounded p-3 mt-2">
+                                @(string.IsNullOrWhiteSpace(Model.Remarks)
+                                    ? "No remarks available"
+                                    : Model.Remarks)
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <a asp-action="Index" class="btn btn-secondary">
+                        Back to Readings
+                    </a>
+
+                    <a asp-controller="Alert"
+                       asp-action="Index"
+                       class="btn btn-outline-danger ms-2">
+                        View Alerts
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-4">
+
+                    <i class="bi bi-thermometer-half text-primary fs-1"></i>
+
+                    <h5 class="fw-bold mt-3">Temperature Status</h5>
+
+                    @if (isOutOfRange)
+                    {
+                        <div class="alert alert-danger mt-3">
+                            <strong>Temperature Violation!</strong>
+                            <p class="mb-0 mt-2">
+                                The recorded temperature is outside
+                                the allowed product temperature range.
+                                An automatic alert should be generated
+                                when this reading is saved.
+                            </p>
+                        </div>
+                    }
+                    else if (product != null)
+                    {
+                        <div class="alert alert-success mt-3">
+                            <strong>Temperature Normal</strong>
+                            <p class="mb-0 mt-2">
+                                The recorded temperature is within
+                                the allowed product temperature range.
+                            </p>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="alert alert-secondary mt-3">
+                            Product temperature limits are unavailable.
+                        </div>
+                    }
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

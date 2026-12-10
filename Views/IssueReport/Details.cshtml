@@ -1,0 +1,161 @@
+﻿
+@model ColdChainMonitor.Models.IssueReport
+
+@{
+    ViewData["Title"] = "Issue Details";
+    Layout = "~/Views/Shared/_ColdChainLayout.cshtml";
+}
+
+<style>
+    .details-card {
+        background: white;
+        border-radius: 18px;
+        padding: 28px;
+        box-shadow: 0 5px 25px rgba(0,0,0,.05);
+    }
+
+    .detail-label {
+        color: #64748b;
+        font-size: 13px;
+        margin-bottom: 5px;
+    }
+
+    .detail-value {
+        color: #172554;
+        font-weight: 600;
+    }
+</style>
+
+<div class="container-fluid py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold">Issue Details</h3>
+            <p class="text-secondary">
+                Review the worker's reported problem.
+            </p>
+        </div>
+
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            Back to Reports
+        </a>
+    </div>
+
+    <div class="details-card">
+
+        <div class="d-flex justify-content-between align-items-start mb-4">
+            <div>
+                <span class="badge bg-danger mb-2">
+                    @Model.Severity Priority
+                </span>
+
+                <h4 class="fw-bold">@Model.Title</h4>
+            </div>
+
+            <span class="badge bg-primary">
+                @Model.Status
+            </span>
+        </div>
+
+        <hr />
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <p class="detail-label">Shipment Number</p>
+                <p class="detail-value">
+                    @Model.Shipment?.ShipmentNumber
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="detail-label">Product</p>
+                <p class="detail-value">
+                    @Model.Shipment?.Product?.ProductName
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="detail-label">Origin</p>
+                <p class="detail-value">
+                    @Model.Shipment?.Origin
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="detail-label">Destination</p>
+                <p class="detail-value">
+                    @Model.Shipment?.Destination
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="detail-label">Reported Date</p>
+                <p class="detail-value">
+                    @Model.CreatedAt.ToLocalTime().ToString("dd MMM yyyy, hh:mm tt")
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="detail-label">Severity</p>
+                <p class="detail-value">@Model.Severity</p>
+            </div>
+
+        </div>
+
+        <hr />
+
+        <h5 class="fw-bold mb-3">Issue Description</h5>
+
+        <div class="p-3 rounded-3 bg-light">
+            @Model.Description
+        </div>
+
+        <hr />
+
+        <h5 class="fw-bold mb-3">Update Issue Status</h5>
+
+        <form asp-controller="IssueReport"
+              asp-action="UpdateStatus"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" name="id" value="@Model.Id" />
+
+            <div class="row g-3 align-items-end">
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">
+                        Status
+                    </label>
+
+                    <select name="status" class="form-select">
+                        <option value="Open"
+                                selected="@(Model.Status == "Open")">
+                            Open
+                        </option>
+
+                        <option value="In Progress"
+                                selected="@(Model.Status == "In Progress")">
+                            In Progress
+                        </option>
+
+                        <option value="Resolved"
+                                selected="@(Model.Status == "Resolved")">
+                            Resolved
+                        </option>
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100">
+                        Update Status
+                    </button>
+                </div>
+
+            </div>
+        </form>
+
+    </div>
+</div>

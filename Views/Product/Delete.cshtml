@@ -1,0 +1,91 @@
+﻿
+@model ColdChainMonitor.Models.Product
+
+@{
+    ViewData["Title"] = "Delete Product";
+}
+
+<div class="mb-4">
+    <a asp-action="Index" class="text-decoration-none text-secondary">
+        <i class="bi bi-arrow-left"></i> Back to Products
+    </a>
+</div>
+
+<div class="mb-4">
+    <h3 class="fw-bold">Delete Product</h3>
+    <p class="muted-text">
+        Review the product before deleting it.
+    </p>
+</div>
+
+<div class="content-card">
+
+    <div class="text-center py-4">
+
+        <div class="stat-icon bg-danger-subtle text-danger mx-auto"
+             style="width:75px;height:75px;font-size:30px;">
+            <i class="bi bi-trash"></i>
+        </div>
+
+        <h4 class="fw-bold mt-3">Are you sure?</h4>
+
+        <p class="muted-text">
+            You are about to delete this product.
+        </p>
+
+    </div>
+
+    <div class="alert alert-warning border-0">
+        <i class="bi bi-exclamation-triangle me-2"></i>
+        This action cannot be undone. Products linked to existing
+        shipments may not be deletable until those relationships
+        are handled.
+    </div>
+
+    <div class="stat-card mb-4">
+
+        <p class="muted-text mb-1">Product ID</p>
+        <h6 class="fw-bold">#@Model.Id</h6>
+
+        <hr />
+
+        <p class="muted-text mb-1">Product Name</p>
+        <h6 class="fw-bold">@Model.ProductName</h6>
+
+        <hr />
+
+        <p class="muted-text mb-1">Description</p>
+        <h6 class="fw-bold">
+            @(Model.Description ?? "No description")
+        </h6>
+
+        <hr />
+
+        <p class="muted-text mb-1">Temperature Range</p>
+        <h6 class="fw-bold text-success">
+            @Model.MinTemperature °C -
+            @Model.MaxTemperature °C
+        </h6>
+
+    </div>
+
+    <form asp-action="Delete" method="post">
+
+        <input type="hidden" asp-for="Id" />
+
+        <div class="d-flex justify-content-end gap-2">
+
+            <a asp-action="Index" class="btn btn-light border">
+                Cancel
+            </a>
+
+            <button type="submit" class="btn btn-danger">
+                <i class="bi bi-trash me-2"></i>
+                Yes, Delete Product
+            </button>
+
+        </div>
+
+    </form>
+
+</div>

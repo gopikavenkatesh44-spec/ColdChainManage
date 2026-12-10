@@ -1,0 +1,91 @@
+﻿
+@model IEnumerable<ColdChainMonitor.Models.Shipment>
+
+@{
+    ViewData["Title"] = "Assigned Shipments";
+    Layout = "~/Views/Shared/_ColdChainLayout.cshtml";
+}
+
+<div class="container-fluid py-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold">Worker Shipments</h3>
+            <p class="text-secondary mb-0">
+                Assigned to: <strong>@ViewBag.WorkerName</strong>
+            </p>
+        </div>
+
+        <a asp-action="Index" class="btn btn-outline-secondary">
+            Back to Workers
+        </a>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body">
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-light">
+                        <tr>
+                            <th>Shipment Number</th>
+                            <th>Product</th>
+                            <th>Origin</th>
+                            <th>Destination</th>
+                            <th>Vehicle</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                    @if (Model.Any())
+                    {
+                        foreach (var shipment in Model)
+                        {
+                            <tr>
+                                <td class="fw-semibold">
+                                    @shipment.ShipmentNumber
+                                </td>
+
+                                <td>
+                                    @shipment.Product?.ProductName
+                                </td>
+
+                                <td>@shipment.Origin</td>
+                                <td>@shipment.Destination</td>
+                                <td>@shipment.VehicleNumber</td>
+
+                                <td>
+                                    @{
+                                        var badgeClass =
+                                            shipment.Status == "Delivered"
+                                                ? "bg-success"
+                                                : shipment.Status == "In Transit"
+                                                    ? "bg-primary"
+                                                    : "bg-warning text-dark";
+                                    }
+
+                                    <span class="badge @badgeClass">
+                                        @shipment.Status
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6"
+                                class="text-center text-secondary py-4">
+                                No shipments assigned to this worker.
+                            </td>
+                        </tr>
+                    }
+                    </tbody>
+
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

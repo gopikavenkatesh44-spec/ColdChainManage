@@ -1,0 +1,133 @@
+﻿
+@model ColdChainMonitor.ViewModels.ProfileEditViewModel
+
+@{
+    ViewData["Title"] = "My Profile";
+    Layout = "~/Views/Shared/_ColdChainLayout.cshtml";
+}
+
+<style>
+    .profile-card {
+        background: white;
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: 0 6px 25px rgba(0,0,0,.06);
+    }
+
+    .profile-avatar {
+        width: 85px;
+        height: 85px;
+        border-radius: 50%;
+        background: #e0e7ff;
+        color: #4338ca;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 35px;
+    }
+
+    .profile-label {
+        color: #64748b;
+        font-size: 13px;
+    }
+
+    .profile-value {
+        color: #172554;
+        font-weight: 600;
+    }
+</style>
+
+<div class="container-fluid py-4">
+
+    <h3 class="fw-bold mb-1">My Profile</h3>
+
+    <p class="text-secondary mb-4">
+        View and manage your account information.
+    </p>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Success"]
+        </div>
+    }
+
+    <div class="profile-card">
+
+        <div class="d-flex align-items-center gap-4 mb-4">
+
+            <div class="profile-avatar">
+                <i class="bi bi-person"></i>
+            </div>
+
+            <div>
+                @if (ViewBag.IsAdmin != true)
+                {
+                    <h4 class="fw-bold mb-1">
+                        @Model.FullName
+                    </h4>
+                }
+
+                @if (ViewBag.IsAdmin == true)
+                {
+                    <span class="badge bg-primary">
+                        Administrator
+                    </span>
+                }
+                else
+                {
+                    <span class="badge bg-success">
+                        Worker Account
+                    </span>
+                }
+            </div>
+
+        </div>
+
+        <hr />
+
+        <div class="row g-4 mt-2">
+
+            @if (ViewBag.IsAdmin != true)
+            {
+                <div class="col-md-6">
+                    <p class="profile-label">Full Name</p>
+                    <p class="profile-value">@Model.FullName</p>
+                </div>
+            }
+
+            <div class="col-md-6">
+                <p class="profile-label">Email Address</p>
+                <p class="profile-value">@Model.Email</p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="profile-label">Mobile Number</p>
+                <p class="profile-value">
+                    @(string.IsNullOrWhiteSpace(Model.PhoneNumber)
+                        ? "Not added"
+                        : Model.PhoneNumber)
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <p class="profile-label">Account ID</p>
+                <p class="profile-value">@ViewBag.UserId</p>
+            </div>
+
+        </div>
+
+        <hr />
+
+        <a asp-controller="Profile"
+           asp-action="Edit"
+           class="btn btn-primary px-4">
+
+            <i class="bi bi-pencil-square me-2"></i>
+            Edit Profile
+
+        </a>
+
+    </div>
+
+</div>

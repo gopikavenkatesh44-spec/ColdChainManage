@@ -1,0 +1,260 @@
+﻿
+@{
+    ViewData["Title"] = "System Settings";
+}
+
+<div class="container-fluid">
+
+    <div class="mb-4">
+        <h2 class="fw-bold">System Settings</h2>
+        <p class="text-muted">
+            Manage your Cold Chain Monitoring System information
+        </p>
+    </div>
+
+    <!-- Administrator Profile -->
+    <div class="card border-0 shadow-sm mb-4">
+
+        <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+
+                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-3"
+                     style="width:60px;height:60px;font-size:24px;">
+
+                    <i class="bi bi-person-fill"></i>
+
+                </div>
+
+                <div>
+                    <h5 class="fw-bold mb-1">
+                        Administrator Profile
+                    </h5>
+
+                    <p class="text-muted mb-0">
+                        System Administrator
+                    </p>
+                </div>
+
+            </div>
+
+            <hr />
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="text-muted">Role</label>
+                    <h6 class="fw-semibold">
+                        Administrator
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">Email Address</label>
+                    <h6 class="fw-semibold">
+                        @ViewBag.AdminEmail
+                    </h6>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Monitoring Settings -->
+    <div class="card border-0 shadow-sm mb-4">
+
+        <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+
+                <i class="bi bi-thermometer-half text-primary fs-3 me-3"></i>
+
+                <div>
+                    <h5 class="fw-bold mb-1">
+                        Temperature Monitoring
+                    </h5>
+
+                    <p class="text-muted mb-0">
+                        Temperature monitoring information
+                    </p>
+                </div>
+
+            </div>
+
+            <hr />
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Temperature Unit
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        Celsius (°C)
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Monitoring Status
+                    </label>
+
+                    <span class="badge bg-success">
+                        Available
+                    </span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Alert Generation
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        Automatic
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Temperature Limits
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        Product Based
+                    </h6>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- System Information -->
+    <div class="card border-0 shadow-sm mb-4">
+
+        <div class="card-body p-4">
+
+            <div class="d-flex align-items-center mb-3">
+
+                <i class="bi bi-gear-fill text-primary fs-3 me-3"></i>
+
+                <div>
+                    <h5 class="fw-bold mb-1">
+                        System Information
+                    </h5>
+
+                    <p class="text-muted mb-0">
+                        Application details
+                    </p>
+                </div>
+
+            </div>
+
+            <hr />
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Application Name
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        Cold Chain Monitoring System
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Application Version
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        Version 1.0
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Framework
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        ASP.NET Core MVC
+                    </h6>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="text-muted">
+                        Database
+                    </label>
+
+                    <h6 class="fw-semibold">
+                        SQL Server
+                    </h6>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Quick Navigation -->
+    <div class="card border-0 shadow-sm">
+
+        <div class="card-body p-4">
+
+            <h5 class="fw-bold mb-3">
+                Quick Navigation
+            </h5>
+
+            <div class="d-flex flex-wrap gap-2">
+
+                <a asp-controller="Home"
+                   asp-action="Index"
+                   class="btn btn-outline-primary">
+
+                    <i class="bi bi-grid me-1"></i>
+                    Dashboard
+
+                </a>
+
+                <a asp-controller="Product"
+                   asp-action="Index"
+                   class="btn btn-outline-primary">
+
+                    <i class="bi bi-box-seam me-1"></i>
+                    Products
+
+                </a>
+
+                <a asp-controller="Shipment"
+                   asp-action="Index"
+                   class="btn btn-outline-primary">
+
+                    <i class="bi bi-truck me-1"></i>
+                    Shipments
+
+                </a>
+
+                <a asp-controller="Alert"
+                   asp-action="Index"
+                   class="btn btn-outline-danger">
+
+                    <i class="bi bi-bell me-1"></i>
+                    Alerts
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

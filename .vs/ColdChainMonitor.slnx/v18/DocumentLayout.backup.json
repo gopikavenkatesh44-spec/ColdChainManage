@@ -1,0 +1,1159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\worker\\temperatureentry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\worker\\temperatureentry.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\shipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\temperaturelogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\temperaturelogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\workermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\workermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\viewmodels\\workermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:viewmodels\\workermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\profile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\profile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\account\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\viewmodels\\profileeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:viewmodels\\profileeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\workermanagement\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\workermanagement\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\home\\publichome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\home\\publichome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shared\\_coldchainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shared\\_coldchainlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\workermanagement\\assignedshipments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\workermanagement\\assignedshipments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\viewmodels\\workerassignmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:viewmodels\\workerassignmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\issuereport\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\issuereport\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\issuereport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\issuereport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\worker\\reportissue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\worker\\reportissue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\issuereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\issuereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\worker\\temperaturehistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\worker\\temperaturehistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\models\\issuereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:models\\issuereport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shipment\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shipment\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\home\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\home\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\models\\temperaturelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:models\\temperaturelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\worker\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shipment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shipment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shipment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shipment\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shipment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shipment\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\data\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:data\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\settingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\alertcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\alertcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\temperaturelog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\temperaturelog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\settings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\settings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\migrations\\20261207042230_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:migrations\\20261207042230_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\migrations\\20261206060715_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:migrations\\20261206060715_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\coldchainmonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:coldchainmonitor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\report\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\temperaturelog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\temperaturelog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\temperaturelog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\temperaturelog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\alert\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\alert\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\alert\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\alert\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\models\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:models\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\shipment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\shipment\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:wwwroot\\stylesheet.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gopik\\source\\repos\\cold.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\migrations\\20261207103902_addworkerissuereports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:migrations\\20261207103902_addworkerissuereports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|c:\\users\\gopik\\desktop\\hello world\\coldchainmonitor\\migrations\\20261207102850_addshipmentworkerassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6111B388-E83A-2EB3-2A2F-63E803B3DAB2}|ColdChainMonitor.csproj|solutionrelative:migrations\\20261207102850_addshipmentworkerassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T06:01:34.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAgwNYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:08:22.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:36:21.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TemperatureEntry.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\TemperatureEntry.cshtml",
+              "RelativeDocumentMoniker": "Views\\Worker\\TemperatureEntry.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\TemperatureEntry.cshtml",
+              "RelativeToolTip": "Views\\Worker\\TemperatureEntry.cshtml",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAswAgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:37:53.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WorkerController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\WorkerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WorkerController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\WorkerController.cs",
+              "RelativeToolTip": "Controllers\\WorkerController.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAgwDEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T09:35:50.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShipmentController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ShipmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShipmentController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ShipmentController.cs",
+              "RelativeToolTip": "Controllers\\ShipmentController.cs",
+              "ViewState": "AgIAABUBAAAAAAAAAAAuwCgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:56:41.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAIwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:52:33.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\WorkerManagement\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\Index.cshtml",
+              "RelativeToolTip": "Views\\WorkerManagement\\Index.cshtml",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAIwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T13:28:16.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkerManagementController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\WorkerManagementController.cs",
+              "RelativeDocumentMoniker": "ViewModels\\WorkerManagementController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\WorkerManagementController.cs",
+              "RelativeToolTip": "ViewModels\\WorkerManagementController.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAswMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:55:29.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TemperatureLogController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\TemperatureLogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TemperatureLogController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\TemperatureLogController.cs",
+              "RelativeToolTip": "Controllers\\TemperatureLogController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAgwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:08:44.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:48:12.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Profile\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Profile\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Profile\\Edit.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAIwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:52:56.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAQwCEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T04:42:39.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Account\\Profile.cshtml",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T06:08:26.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProfileEditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\ProfileEditViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProfileEditViewModel.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\ProfileEditViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ProfileEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:47:36.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:07:02.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Assign.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\Assign.cshtml",
+              "RelativeDocumentMoniker": "Views\\WorkerManagement\\Assign.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\Assign.cshtml",
+              "RelativeToolTip": "Views\\WorkerManagement\\Assign.cshtml",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAIwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T13:29:04.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PublicHome.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\PublicHome.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\PublicHome.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\PublicHome.cshtml",
+              "RelativeToolTip": "Views\\Home\\PublicHome.cshtml",
+              "ViewState": "AgIAAPECAAAAAAAAAAAAAKEEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T06:10:55.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ColdChainLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shared\\_ColdChainLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ColdChainLayout.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shared\\_ColdChainLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ColdChainLayout.cshtml",
+              "ViewState": "AgIAAB8BAAAAAAAAAAAqwC0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:19:20.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssignedShipments.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\AssignedShipments.cshtml",
+              "RelativeDocumentMoniker": "Views\\WorkerManagement\\AssignedShipments.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\WorkerManagement\\AssignedShipments.cshtml",
+              "RelativeToolTip": "Views\\WorkerManagement\\AssignedShipments.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAIwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T13:29:37.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WorkerAssignmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\WorkerAssignmentViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\WorkerAssignmentViewModel.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\WorkerAssignmentViewModel.cs",
+              "RelativeToolTip": "ViewModels\\WorkerAssignmentViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:55:03.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\IssueReport\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\IssueReport\\Details.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\IssueReport\\Details.cshtml",
+              "RelativeToolTip": "Views\\IssueReport\\Details.cshtml",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAIwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:45:57.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\IssueReport\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\IssueReport\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\IssueReport\\Index.cshtml",
+              "RelativeToolTip": "Views\\IssueReport\\Index.cshtml",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAIwKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:45:21.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ReportIssue.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\ReportIssue.cshtml",
+              "RelativeDocumentMoniker": "Views\\Worker\\ReportIssue.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\ReportIssue.cshtml",
+              "RelativeToolTip": "Views\\Worker\\ReportIssue.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAIwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:43:34.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IssueReportController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\IssueReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IssueReportController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\IssueReportController.cs",
+              "RelativeToolTip": "Controllers\\IssueReportController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAqwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:41:02.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20261207103902_AddWorkerIssueReports.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207103902_AddWorkerIssueReports.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261207103902_AddWorkerIssueReports.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207103902_AddWorkerIssueReports.cs",
+              "RelativeToolTip": "Migrations\\20261207103902_AddWorkerIssueReports.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:39:02.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TemperatureHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\TemperatureHistory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Worker\\TemperatureHistory.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\TemperatureHistory.cshtml",
+              "RelativeToolTip": "Views\\Worker\\TemperatureHistory.cshtml",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAIwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T10:38:32.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAqwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T06:00:46.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IssueReport.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\IssueReport.cs",
+              "RelativeDocumentMoniker": "Models\\IssueReport.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\IssueReport.cs",
+              "RelativeToolTip": "Models\\IssueReport.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:36:47.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shipment\\Details.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Details.cshtml",
+              "RelativeToolTip": "Views\\Shipment\\Details.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAIwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:46:01.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\UserDashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\UserDashboard.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\UserDashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\UserDashboard.cshtml",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAwwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T05:11:13.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "20261207102850_AddShipmentWorkerAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207102850_AddShipmentWorkerAssignment.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261207102850_AddShipmentWorkerAssignment.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207102850_AddShipmentWorkerAssignment.cs",
+              "RelativeToolTip": "Migrations\\20261207102850_AddShipmentWorkerAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T10:28:50.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TemperatureLog.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\TemperatureLog.cs",
+              "RelativeDocumentMoniker": "Models\\TemperatureLog.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\TemperatureLog.cs",
+              "RelativeToolTip": "Models\\TemperatureLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T05:58:45.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Worker\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Worker\\Index.cshtml",
+              "RelativeToolTip": "Views\\Worker\\Index.cshtml",
+              "ViewState": "AgIAALQAAAAAAAAAAAAiwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T09:37:51.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shipment\\Create.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Create.cshtml",
+              "RelativeToolTip": "Views\\Shipment\\Create.cshtml",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAANQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:45:05.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shipment\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Shipment\\Edit.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAiwNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:45:31.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shipment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Index.cshtml",
+              "RelativeToolTip": "Views\\Shipment\\Index.cshtml",
+              "ViewState": "AgIAANQAAAAAAAAAAAAiwPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:44:15.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Shipment.cs",
+              "RelativeDocumentMoniker": "Models\\Shipment.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Shipment.cs",
+              "RelativeToolTip": "Models\\Shipment.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T05:58:27.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAwwPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T04:13:52.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Data\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "Data\\IdentitySeeder.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Data\\IdentitySeeder.cs",
+              "RelativeToolTip": "Data\\IdentitySeeder.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:26:44.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAwwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T04:14:24.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T05:58:11.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\SettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SettingsController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\SettingsController.cs",
+              "RelativeToolTip": "Controllers\\SettingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:25:17.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAqwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:29:43.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AlertController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\AlertController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlertController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\AlertController.cs",
+              "RelativeToolTip": "Controllers\\AlertController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:14:49.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAmwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T06:39:46.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAIwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:00:39.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:20:45.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\TemperatureLog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Index.cshtml",
+              "RelativeToolTip": "Views\\TemperatureLog\\Index.cshtml",
+              "ViewState": "AgIAAKYAAAAAAAAAAADwv7EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:10:08.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Settings\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Settings\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Settings\\Index.cshtml",
+              "RelativeToolTip": "Views\\Settings\\Index.cshtml",
+              "ViewState": "AgIAAPUAAAAAAAAAAADwvwQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:26:20.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20261207042230_AddIdentityTables.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207042230_AddIdentityTables.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261207042230_AddIdentityTables.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261207042230_AddIdentityTables.cs",
+              "RelativeToolTip": "Migrations\\20261207042230_AddIdentityTables.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAmwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:22:30.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20261206060715_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261206060715_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261206060715_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Migrations\\20261206060715_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20261206060715_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T06:07:15.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:06:25.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Report\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Report\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Report\\Index.cshtml",
+              "RelativeToolTip": "Views\\Report\\Index.cshtml",
+              "ViewState": "AgIAAAQCAAAAAAAAAAAQwCYCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:30:49.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ColdChainMonitor.csproj",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ColdChainMonitor.csproj",
+              "RelativeDocumentMoniker": "ColdChainMonitor.csproj",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\ColdChainMonitor.csproj",
+              "RelativeToolTip": "ColdChainMonitor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-06T05:56:01.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\TemperatureLog\\Details.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Details.cshtml",
+              "RelativeToolTip": "Views\\TemperatureLog\\Details.cshtml",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAIwKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:11:04.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\TemperatureLog\\Create.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\TemperatureLog\\Create.cshtml",
+              "RelativeToolTip": "Views\\TemperatureLog\\Create.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAIwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:10:39.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Alert\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alert\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Alert\\Index.cshtml",
+              "RelativeToolTip": "Views\\Alert\\Index.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAkwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:16:12.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Alert\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alert\\Details.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Alert\\Details.cshtml",
+              "RelativeToolTip": "Views\\Alert\\Details.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T10:16:42.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Alert.cs",
+              "RelativeDocumentMoniker": "Models\\Alert.cs",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Models\\Alert.cs",
+              "RelativeToolTip": "Models\\Alert.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T05:59:06.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shipment\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Shipment\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Shipment\\Delete.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:46:27.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAiwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:22:30.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAP0AAAAAAAAAAADwvxQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:12:01.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAiwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:23:05.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAiwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:23:32.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T07:14:08.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "StyleSheet.css",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\wwwroot\\StyleSheet.css",
+              "RelativeDocumentMoniker": "wwwroot\\StyleSheet.css",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\wwwroot\\StyleSheet.css",
+              "RelativeToolTip": "wwwroot\\StyleSheet.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-06T09:01:31.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-06T08:14:14.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-06T07:42:34.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "cold.sql",
+              "DocumentMoniker": "C:\\Users\\gopik\\source\\repos\\cold.sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\cold.sql",
+              "ToolTip": "C:\\Users\\gopik\\source\\repos\\cold.sql",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\cold.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-06T06:27:25.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gopik\\Desktop\\Hello World\\ColdChainMonitor\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-06T05:53:16.347Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+﻿@{
+    ViewData["Title"] = "My Profile";
+    Layout = "_ColdChainLayout";
+}
+
+<div class="container-fluid py-3">
+
+    <div class="mb-4">
+        <h2 class="fw-bold">
+            <i class="bi bi-person-circle text-primary me-2"></i>
+            My Profile
+        </h2>
+        <p class="text-secondary">
+            View your personal and account information.
+        </p>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4"
+         style="max-width:850px;">
+
+        <div class="card-body p-4 p-md-5">
+
+            <div class="text-center mb-4">
+                <div class="rounded-circle bg-primary bg-opacity-10
+                    text-primary d-flex align-items-center
+                    justify-content-center mx-auto mb-3"
+                     style="width:100px;height:100px;">
+                    <i class="bi bi-person-fill fs-1"></i>
+                </div>
+
+                <h3 class="fw-bold mb-1">
+                    @ViewBag.FullName
+                </h3>
+
+                <span class="badge bg-primary rounded-pill px-3 py-2">
+                    @ViewBag.Role
+                </span>
+            </div>
+
+            <hr />
+
+            <h5 class="fw-bold mb-4">Account Information</h5>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Full Name</small>
+                        <h6 class="fw-semibold mt-2 mb-0">
+                            @ViewBag.FullName
+                        </h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Email Address</small>
+                        <h6 class="fw-semibold mt-2 mb-0">
+                            @ViewBag.Email
+                        </h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Username</small>
+                        <h6 class="fw-semibold mt-2 mb-0">
+                            @ViewBag.UserName
+                        </h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Phone Number</small>
+                        <h6 class="fw-semibold mt-2 mb-0">
+                            @(ViewBag.PhoneNumber ?? "Not provided")
+                        </h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Account Role</small>
+                        <h6 class="fw-semibold mt-2 mb-0">
+                            @ViewBag.Role
+                        </h6>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-3 bg-light rounded-3 h-100">
+                        <small class="text-secondary">Account Status</small>
+                        <h6 class="fw-semibold text-success mt-2 mb-0">
+                            <i class="bi bi-check-circle-fill me-1"></i>
+                            Active
+                        </h6>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-4">
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-controller="Home" asp-action="Index"
+                       class="btn btn-primary">
+                        <i class="bi bi-speedometer2 me-2"></i>
+                        Back to Dashboard
+                    </a>
+                }
+                else
+                {
+                    <a asp-controller="Home" asp-action="UserDashboard"
+                       class="btn btn-primary">
+                        <i class="bi bi-speedometer2 me-2"></i>
+                        Back to Dashboard
+                    </a>
+                }
+            </div>
+
+        </div>
+    </div>
+</div>

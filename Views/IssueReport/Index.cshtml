@@ -1,0 +1,170 @@
+﻿
+@model IEnumerable<ColdChainMonitor.Models.IssueReport>
+
+@{
+    ViewData["Title"] = "Issue Reports";
+    Layout = "~/Views/Shared/_ColdChainLayout.cshtml";
+}
+
+<style>
+    .report-stat {
+        background: white;
+        padding: 22px;
+        border-radius: 16px;
+        box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    }
+
+    .report-table {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,.05);
+    }
+
+    .report-table th {
+        background: #f8fafc;
+        color: #475569;
+        padding: 16px;
+        font-size: 13px;
+    }
+
+    .report-table td {
+        padding: 16px;
+        vertical-align: middle;
+    }
+
+    .status {
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+    }
+
+    .open { background: #fee2e2; color: #b91c1c; }
+    .progress { background: #fef3c7; color: #92400e; }
+    .resolved { background: #dcfce7; color: #166534; }
+</style>
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <h3 class="fw-bold">Worker Issue Reports</h3>
+        <p class="text-secondary">
+            Review and manage issues submitted by workers.
+        </p>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-4">
+            <div class="report-stat">
+                <p class="text-secondary mb-2">Total Reports</p>
+                <h2 class="fw-bold">@ViewBag.TotalReports</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="report-stat">
+                <p class="text-secondary mb-2">Open Issues</p>
+                <h2 class="fw-bold text-danger">@ViewBag.OpenReports</h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="report-stat">
+                <p class="text-secondary mb-2">Resolved Issues</p>
+                <h2 class="fw-bold text-success">@ViewBag.ResolvedReports</h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="report-table table-responsive">
+
+        <table class="table table-hover mb-0">
+
+            <thead>
+                <tr>
+                    <th>Issue</th>
+                    <th>Shipment</th>
+                    <th>Severity</th>
+                    <th>Reported Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Any())
+                {
+                    foreach (var report in Model)
+                    {
+                        var statusClass =
+                            report.Status == "Resolved" ? "resolved" :
+                            report.Status == "In Progress" ? "progress" : "open";
+
+                        <tr>
+                            <td>
+                                <strong>@report.Title</strong>
+                                <div class="small text-secondary">
+                                    @report.Description
+                                </div>
+                            </td>
+
+                            <td>
+                                @report.Shipment?.ShipmentNumber
+                            </td>
+
+                            <td>
+                                <span class="badge bg-warning text-dark">
+                                    @report.Severity
+                                </span>
+                            </td>
+
+                            <td>
+                                @report.CreatedAt.ToLocalTime().ToString("dd MMM yyyy")
+                            </td>
+
+                            <td>
+                                <span class="status @statusClass">
+                                    @report.Status
+                                </span>
+                            </td>
+
+                            <td>
+                                <a asp-controller="IssueReport"
+                                   asp-action="Details"
+                                   asp-route-id="@report.Id"
+                                   class="btn btn-sm btn-primary">
+                                    View Details
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="6" class="text-center py-5">
+                            <i class="bi bi-inbox fs-1 text-secondary"></i>
+                            <p class="text-secondary mt-2">
+                                No issue reports submitted yet.
+                            </p>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+</div>

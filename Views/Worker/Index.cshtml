@@ -1,0 +1,218 @@
+﻿@model IEnumerable<ColdChainMonitor.Models.Shipment>
+
+@{
+    ViewData["Title"] = "Worker Dashboard";
+    var shipments = Model?.ToList() ?? new List<ColdChainMonitor.Models.Shipment>();
+}
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <h2 class="fw-bold">Worker Dashboard</h2>
+        <p class="text-secondary">
+            Manage your assigned shipments and update delivery progress.
+        </p>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["Success"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show">
+            @TempData["Error"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Statistics -->
+    <div class="row g-4 mb-4">
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                    <p class="text-secondary mb-2">Total Shipments</p>
+                    <h2 class="fw-bold">@ViewBag.TotalShipments</h2>
+                    <i class="bi bi-truck text-primary fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                    <p class="text-secondary mb-2">In Transit</p>
+                    <h2 class="fw-bold">@ViewBag.InTransit</h2>
+                    <i class="bi bi-arrow-left-right text-warning fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                    <p class="text-secondary mb-2">Delivered</p>
+                    <h2 class="fw-bold">@ViewBag.Delivered</h2>
+                    <i class="bi bi-check-circle text-success fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-body p-4">
+                    <p class="text-secondary mb-2">Pending</p>
+                    <h2 class="fw-bold">@ViewBag.Pending</h2>
+                    <i class="bi bi-clock-history text-danger fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Assigned Shipments -->
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body p-4">
+
+            <h5 class="fw-bold mb-1">My Assigned Shipments</h5>
+            <p class="text-secondary small mb-4">
+                View your shipment details and update delivery status.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+
+                    <thead class="table-light">
+                        <tr>
+                            <th>Shipment</th>
+                            <th>Product</th>
+                            <th>Route</th>
+                            <th>Vehicle</th>
+                            <th>Status</th>
+                            <th>Temperature Logs</th>
+                            <th>Update Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @if (shipments.Any())
+                        {
+                            @foreach (var shipment in shipments)
+                            {
+                                <tr>
+                                    <td class="fw-bold text-primary">
+                                        @shipment.ShipmentNumber
+                                    </td>
+
+                                    <td>
+                                        @shipment.Product?.ProductName
+                                    </td>
+
+                                    <td>
+                                        <div>@shipment.Origin</div>
+                                        <small class="text-secondary">
+                                            <i class="bi bi-arrow-down"></i>
+                                            @shipment.Destination
+                                        </small>
+                                    </td>
+
+                                    <td>@shipment.VehicleNumber</td>
+
+                                    <td>
+                                        @if (shipment.Status == "Delivered")
+                                        {
+                                            <span class="badge bg-success">Delivered</span>
+                                        }
+                                        else if (shipment.Status == "Pending")
+                                        {
+                                            <span class="badge bg-warning text-dark">Pending</span>
+                                        }
+                                        else if (shipment.Status == "Cancelled")
+                                        {
+                                            <span class="badge bg-danger">Cancelled</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-primary">@shipment.Status</span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <span class="badge bg-info text-dark">
+                                            @(shipment.TemperatureLogs?.Count ?? 0) Logs
+                                        </span>
+                                    </td>
+
+                                    <td>
+                                        @if (shipment.Status != "Delivered" &&
+                                             shipment.Status != "Cancelled")
+                                        {
+                                            <form asp-controller="Worker"
+                                                  asp-action="UpdateStatus"
+                                                  method="post">
+
+                                                @Html.AntiForgeryToken()
+
+                                                <input type="hidden"
+                                                       name="id"
+                                                       value="@shipment.Id" />
+
+                                                <select name="status"
+                                                        class="form-select form-select-sm mb-2">
+
+                                                    @if (shipment.Status == "Pending")
+                                                    {
+                                                        <option value="In Transit">In Transit</option>
+                                                        <option value="Delivered">Delivered</option>
+                                                    }
+                                                    else
+                                                    {
+                                                        <option value="Delivered">Delivered</option>
+                                                    }
+
+                                                </select>
+
+                                                <button type="submit"
+                                                        class="btn btn-sm btn-primary w-100">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                    Update
+                                                </button>
+
+                                            </form>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-secondary small">
+                                                No further updates
+                                            </span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="7" class="text-center py-5">
+                                    <i class="bi bi-truck fs-1 text-secondary"></i>
+                                    <h5 class="fw-bold mt-3">No Shipments Assigned</h5>
+                                    <p class="text-secondary">
+                                        Your administrator has not assigned any shipments yet.
+                                    </p>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</div>

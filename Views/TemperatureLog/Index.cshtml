@@ -1,0 +1,181 @@
+﻿
+@model IEnumerable<ColdChainMonitor.Models.TemperatureLog>
+
+@{
+    ViewData["Title"] = "Temperature Monitoring";
+}
+
+<div class="container-fluid">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">Temperature Monitoring</h2>
+            <p class="text-muted mb-0">
+                Monitor and track shipment temperature readings
+            </p>
+        </div>
+
+        <a asp-action="Create" class="btn btn-primary">
+            <i class="bi bi-plus-circle me-1"></i>
+            Add Temperature
+        </a>
+    </div>
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Total Readings</p>
+                    <h3 class="fw-bold">@Model.Count()</h3>
+                    <i class="bi bi-thermometer-half text-primary fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Normal Readings</p>
+                    <h3 class="fw-bold text-success">
+                        @Model.Count(t =>
+                            t.Shipment?.Product != null &&
+                            t.Temperature >= t.Shipment.Product.MinTemperature &&
+                            t.Temperature <= t.Shipment.Product.MaxTemperature)
+                    </h3>
+                    <i class="bi bi-check-circle text-success fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body">
+                    <p class="text-muted mb-1">Out of Range</p>
+                    <h3 class="fw-bold text-danger">
+                        @Model.Count(t =>
+                            t.Shipment?.Product != null &&
+                            (t.Temperature < t.Shipment.Product.MinTemperature ||
+                             t.Temperature > t.Shipment.Product.MaxTemperature))
+                    </h3>
+                    <i class="bi bi-exclamation-triangle text-danger fs-3"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="card border-0 shadow-sm">
+
+        <div class="card-body">
+
+            <h5 class="fw-bold mb-3">Temperature Reading History</h5>
+
+            @if (!Model.Any())
+            {
+                <div class="text-center py-5">
+                    <i class="bi bi-thermometer text-muted fs-1"></i>
+                    <h5 class="mt-3">No Temperature Readings</h5>
+                    <p class="text-muted">
+                        Start monitoring your shipments by adding a reading.
+                    </p>
+                    <a asp-action="Create" class="btn btn-primary">
+                        Add First Reading
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+
+                    <table class="table table-hover align-middle">
+
+                        <thead class="table-light">
+                            <tr>
+                                <th>Shipment Number</th>
+                                <th>Temperature</th>
+                                <th>Allowed Range</th>
+                                <th>Recorded Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var log in Model)
+                            {
+                                var product = log.Shipment?.Product;
+
+                                var isOutOfRange = product != null &&
+                                    (log.Temperature < product.MinTemperature ||
+                                     log.Temperature > product.MaxTemperature);
+
+                                <tr>
+                                    <td class="fw-semibold">
+                                        @(log.Shipment?.ShipmentNumber ?? "N/A")
+                                    </td>
+
+                                    <td>
+                                        <strong>@log.Temperature °C</strong>
+                                    </td>
+
+                                    <td>
+                                        @if (product != null)
+                                        {
+                                            <span>
+                                                @product.MinTemperature °C -
+                                                @product.MaxTemperature °C
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span>N/A</span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        @log.RecordedAt.ToString("dd-MM-yyyy HH:mm")
+                                    </td>
+
+                                    <td>
+                                        @if (isOutOfRange)
+                                        {
+                                            <span class="badge bg-danger">
+                                                Out of Range
+                                            </span>
+                                        }
+                                        else if (product != null)
+                                        {
+                                            <span class="badge bg-success">
+                                                Normal
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-secondary">
+                                                Unknown
+                                            </span>
+                                        }
+                                    </td>
+
+                                    <td>
+                                        <a asp-action="Details"
+                                           asp-route-id="@log.Id"
+                                           class="btn btn-sm btn-outline-primary">
+                                            View
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+
+                    </table>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</div>

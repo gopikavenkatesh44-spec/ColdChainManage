@@ -1,0 +1,212 @@
+﻿@model ColdChainMonitor.Models.Shipment
+
+@{
+    ViewData["Title"] = "Create Shipment";
+}
+
+<div class="container-fluid py-4">
+
+    <div class="mb-4">
+        <a asp-action="Index" class="text-decoration-none text-secondary">
+            <i class="bi bi-arrow-left"></i> Back to Shipments
+        </a>
+
+        <h2 class="fw-bold mt-3">Create New Shipment</h2>
+        <p class="text-secondary">
+            Add shipment details and assign a worker.
+        </p>
+    </div>
+
+    <div class="card border-0 shadow-sm rounded-4">
+        <div class="card-body p-4 p-lg-5">
+
+            <form asp-action="Create" method="post">
+
+                @Html.AntiForgeryToken()
+
+                <div asp-validation-summary="ModelOnly"
+                     class="alert alert-danger"></div>
+
+                <h5 class="fw-bold mb-3">
+                    <i class="bi bi-box-seam text-primary me-2"></i>
+                    Shipment Information
+                </h5>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label asp-for="ShipmentNumber"
+                               class="form-label fw-semibold">
+                            Shipment Number
+                        </label>
+
+                        <input asp-for="ShipmentNumber"
+                               class="form-control"
+                               placeholder="Example: SHP-1001" />
+
+                        <span asp-validation-for="ShipmentNumber"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="ProductId"
+                               class="form-label fw-semibold">
+                            Product
+                        </label>
+
+                        <select asp-for="ProductId"
+                                asp-items="ViewBag.ProductId"
+                                class="form-select">
+                            <option value="">-- Select Product --</option>
+                        </select>
+
+                        <span asp-validation-for="ProductId"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Origin"
+                               class="form-label fw-semibold">
+                            Origin
+                        </label>
+
+                        <input asp-for="Origin"
+                               class="form-control"
+                               placeholder="Enter origin location" />
+
+                        <span asp-validation-for="Origin"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Destination"
+                               class="form-label fw-semibold">
+                            Destination
+                        </label>
+
+                        <input asp-for="Destination"
+                               class="form-control"
+                               placeholder="Enter destination location" />
+
+                        <span asp-validation-for="Destination"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="VehicleNumber"
+                               class="form-label fw-semibold">
+                            Vehicle Number
+                        </label>
+
+                        <input asp-for="VehicleNumber"
+                               class="form-control"
+                               placeholder="Example: TN01AB1234" />
+
+                        <span asp-validation-for="VehicleNumber"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="StartDate"
+                               class="form-label fw-semibold">
+                            Start Date
+                        </label>
+
+                        <input asp-for="StartDate"
+                               type="datetime-local"
+                               class="form-control"
+                               asp-format="{0:yyyy-MM-ddTHH:mm}" />
+
+                        <span asp-validation-for="StartDate"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="ExpectedDeliveryDate"
+                               class="form-label fw-semibold">
+                            Expected Delivery Date
+                        </label>
+
+                        <input asp-for="ExpectedDeliveryDate"
+                               type="datetime-local"
+                               class="form-control"
+                               asp-format="{0:yyyy-MM-ddTHH:mm}" />
+
+                        <span asp-validation-for="ExpectedDeliveryDate"
+                              class="text-danger small"></span>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Status"
+                               class="form-label fw-semibold">
+                            Shipment Status
+                        </label>
+
+                        <select asp-for="Status" class="form-select">
+                            <option value="Pending">Pending</option>
+                            <option value="In Transit">In Transit</option>
+                            <option value="Delivered">Delivered</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+
+                        <span asp-validation-for="Status"
+                              class="text-danger small"></span>
+                    </div>
+
+                </div>
+
+                <hr class="my-4" />
+
+                <h5 class="fw-bold mb-2">
+                    <i class="bi bi-person-check text-success me-2"></i>
+                    Assign Worker
+                </h5>
+
+                <p class="text-secondary small">
+                    Select the registered user responsible for this shipment.
+                </p>
+
+                <div class="row">
+                    <div class="col-md-6">
+
+                        <label asp-for="AssignedToUserId"
+                               class="form-label fw-semibold">
+                            Select Worker
+                        </label>
+
+                        <select asp-for="AssignedToUserId"
+                                asp-items="ViewBag.AssignedToUserId"
+                                class="form-select">
+                            <option value="">-- Unassigned --</option>
+                        </select>
+
+                        <span asp-validation-for="AssignedToUserId"
+                              class="text-danger small"></span>
+
+                    </div>
+                </div>
+
+                <div class="mt-5 d-flex flex-wrap gap-2">
+
+                    <button type="submit"
+                            class="btn btn-primary px-4">
+                        <i class="bi bi-check-circle me-2"></i>
+                        Save Shipment
+                    </button>
+
+                    <a asp-action="Index"
+                       class="btn btn-outline-secondary px-4">
+                        Cancel
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
